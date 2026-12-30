@@ -130,7 +130,7 @@ pytest tests/
 
 ## Built by Ever Loza ([never130](https://github.com/never130)) — Software & AI Developer
 
-Portfolio: [everloza-porfolio.netlify.app](https://everloza-porfolio.netlify.app)
+Portfolio: [everloza.dev](https://everloza.dev)
 
 ---
 
@@ -265,4 +265,4 @@ pytest tests/
 
 ## Built by Ever Loza ([never130](https://github.com/never130)) — Software & AI Developer
 
-Portafolio: [everloza-porfolio.netlify.app](https://everloza-porfolio.netlify.app)
+Portafolio: [everloza.dev](https://everloza.dev)
